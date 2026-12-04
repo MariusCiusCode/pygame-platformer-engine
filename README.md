@@ -101,4 +101,6 @@ VS Code is using a different Python interpreter than the one you run the game wi
 
 ## License
 
-Code: add your license here (for example MIT). The code license does not cover any third-party assets you place in the project folder.
+This project's code is released under the [MIT License](LICENSE).
+
+The license covers only the code in this repository. It does not cover any third-party assets (sprites, music, sound effects, fonts) that you place in the project folder.
