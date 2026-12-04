@@ -2,7 +2,7 @@
 
 A 2D side-scrolling platformer built with Python and Pygame. It features tile-based levels, enemies, power-ups, a flagpole and castle ending, and a boss fight with a hidden bonus.
 
-> **Unofficial fan project.** Not affiliated with or endorsed by Nintendo. This repository does not include any original game assets (sprites, music, sound effects or fonts). You must supply your own, see [Assets](#assets).
+> **Unofficial fan project.** Not affiliated with or endorsed by Nintendo. This repository may not include any original game assets (sprites, music, sound effects or fonts). You may need to supply your own, see [Assets](#assets).
 
 ## Requirements
 
